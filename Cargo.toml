@@ -22,20 +22,6 @@ default = ["mimalloc"]
 [build-dependencies]
 glib-build-tools = "0.20.0"
 
-[dependencies.relm4]
-version = "0.9.1"
-features = ["macros", "libadwaita"]
-
-[dependencies.gtk]
-package = "gtk4"
-version = "0.9.6"
-features = ["v4_14"]
-
-[dependencies.adw]
-package = "libadwaita"
-version = "0.7.2"
-features = ["v1_5"]
-
 [dependencies.reqwest]
 package = "reqwest"
 version = "0.12"
@@ -53,6 +39,9 @@ features = [
 ]
 
 [dependencies]
+relm4 = { version = "0.9.1", features = ["macros", "libadwaita"] }
+gtk = { package = "gtk4", version = "0.9.6", features = ["v4_16"] }
+adw = { package = "libadwaita", version = "0.7.2", features = ["v1_5"] }
 mimalloc = { version = "0.1", optional = true }
 
 serde = { version = "1.0", features = ["derive"] }
